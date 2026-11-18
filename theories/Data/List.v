@@ -93,8 +93,8 @@ Proof.
 Qed.
 
 
-Global Instance Foldable_list@{u} {T : Type@{u}} : Foldable (list T) T :=
-  fun _ f x ls => fold_right f x ls.
+Global Instance Foldable_list@{u a} {T : Type@{u}} : Foldable (list T) T :=
+  fun (A : Type@{a}) f x ls => fold_right f x ls.
 
 Require Import ExtLib.Structures.Traversable.
 Require Import ExtLib.Structures.Functor.
